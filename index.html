@@ -1,492 +1,694 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- 1. The Search Title: Put your exact keywords here -->
-    <title>Ophel Ministry </title>
-    <title>Ophel Ministry | Prayer, Worship </title>
-<meta name="description" content="Ophel Ministry is a Christian ministry in Tamil Nadu, India, offering weekly prayer gatherings, worship sessions, youth meetings and spiritual encouragement messages.">
-
-<!-- Profile icon (favicon) -->
-
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ophel Ministry | Gain life; Bring to life</title>
+<meta name="description" content="Welcome to Ophel Ministry website. Join our weekly prayer gatherings, worship sessions, youth meetings, and spiritual encouragement messages.">
+<meta name="keywords" content="ophelministry, ophel ministry, ophel-ministry, ophel church, moondradaippu prayer, maruthadiyoor church, prayer sessions, worship">
+<meta name="google-site-verification" content="kRrOA31pUxFtUrR9cibhkzBXQK8uBaLMUB5Ua1nHGP4">
+<link rel="canonical" href="https://ophel-ministry.com/">
 <link rel="icon" type="image/jpeg" href="logo.jpg">
 
-<!-- When your link is shared on WhatsApp, Facebook, etc. -->
 <meta property="og:title" content="Ophel Ministry">
 <meta property="og:description" content="Weekly prayer, worship, youth meetings and encouragement messages.">
 <meta property="og:image" content="https://ophel-ministry.com/logo.jpg">
 <meta property="og:url" content="https://ophel-ministry.com">
 <meta property="og:type" content="website">
 
-<!-- Helps Google know exactly who you are -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "Church",
   "name": "Ophel Ministry",
-  "url": "https://ophel-ministry.com",
-  "logo": "https://ophel-ministry.com/favicon-192.png",
+  "url": "https://ophel-ministry.com/",
+  "logo": "https://ophel-ministry.com/logo.jpg",
+  "telephone": "+91-8610536522",
+  "email": "churchofophel@gmail.com",
+  "foundingDate": "2010",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "113, South Illayamuthur Road, Moondradaippu",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "627152",
+    "addressCountry": "IN"
+  },
   "sameAs": [
+    "http://www.youtube.com/@ophelchurch5186/",
     "https://www.facebook.com/share/19MY8LEw22/",
-    "https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/"
+    "https://www.instagram.com/ophel_church/"
   ]
 }
 </script>
-    <!-- 2. The Description: Write out your keywords naturally for Google to read -->
-  <!--  <meta name="description" content="Welcome to Ophel Ministry (ophelministry). Join our live prayer sessions, worship, and fellowship online or at Moondradaippu and Maruthadiyoor.">
-    
-    <!-- 3. The Target Keywords: Include all common search variations -->
-   <!-- <meta name="keywords" content="ophelministry, ophel ministry, ophel-ministry, ophel church, moondradaippu prayer, maruthadiyoor church">
-    
-    <!-- Keep your original Google verification tag right here -->
-    <!--<meta name="google-site-verification" content="kRrOA31pUxFtUrR9cibhkzBXQK8uBaLMUB5Ua1nHGP4" />
 
-  <link rel="stylesheet" href="style.css">
-</head>-->
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- THE MOST IMPORTANT TAGS FOR NAME SEARCH -->
-    <title>Ophel Ministry | Gain life; Bring to life</title>
-    <meta name="description" content="Welcome to Ophel Ministry website. Join our weekly prayer gatherings, worship sessions, youth meetings, and spiritual encouragement messages.">
-    <meta name="keywords" content="ophelministry, ophel ministry, ophel-ministry, prayer sessions, worship, ministry website">
-     <meta name="google-site-verification" content="kRrOA31pUxFtUrR9cibhkzBXQK8uBaLMUB5Ua1nHGP4" />
-    <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --night:#16233B;
+    --night2:#1E3050;
+    --stone:#EEF1F3;
+    --paper:#FFFFFF;
+    --ink:#1B2740;
+    --muted:#5A6678;
+    --gold:#B7821A;
+    --gold-d:#8F6410;
+    --gold-l:#E9C46A;
+    --line:#D5DBE1;
+    --ok:#1F7A55;
+    --radius:10px;
+    --wrap:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{margin:0;background:var(--stone);color:var(--ink);font-family:"Hind Madurai",system-ui,sans-serif;font-size:17px;line-height:1.65}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.15;margin:0}
+  :focus-visible{outline:3px solid var(--gold-l);outline-offset:2px}
+  .wrap{max-width:var(--wrap);margin:auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;border-radius:6px;z-index:100}
+  .skip:focus{left:8px}
+
+  /* ---------- header ---------- */
+  header.top{position:sticky;top:0;z-index:50;background:var(--night);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:Literata,serif;font-weight:700;font-size:1.2rem}
+  .brand img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#fff}
+  nav.main{display:flex;align-items:center;gap:6px}
+  nav.main a{text-decoration:none;font-size:.97rem;font-weight:500;padding:8px 13px;border-radius:7px;color:rgba(255,255,255,.88)}
+  nav.main a:hover{background:rgba(255,255,255,.09);color:#fff}
+  nav.main a[aria-current="page"]{color:var(--gold-l)}
+  nav.main a.give{background:var(--gold);color:#fff;font-weight:600;margin-left:6px}
+  nav.main a.give:hover{background:var(--gold-d)}
+  .burger{display:none;background:none;border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;padding:7px 14px;font:600 .95rem "Hind Madurai",sans-serif;cursor:pointer}
+  @media(max-width:820px){
+    .burger{display:block}
+    nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--night);flex-direction:column;align-items:stretch;padding:10px 20px 18px;border-bottom:1px solid rgba(255,255,255,.1)}
+    nav.main.open{display:flex}
+    nav.main a{padding:12px 10px}
+    nav.main a.give{margin:8px 0 0;text-align:center}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    color:#fff;padding:64px 0 100px;
+    background:
+      linear-gradient(180deg,rgba(22,35,59,0) 55%,var(--night) 100%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='64'%3E%3Cpath d='M0 0H96M0 32H96M0 0V32M48 32V64' stroke='%23ffffff' stroke-opacity='.07' fill='none'/%3E%3C/svg%3E"),
+      var(--night);
+  }
+  .hero .wrap{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+  @media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:36px}.hero{padding:44px 0 84px}}
+  .hero h1{font-size:clamp(2.7rem,7vw,4.7rem);font-weight:700;letter-spacing:-.01em}
+  .hero .ta{margin:14px 0 0;font-size:1.35rem;color:var(--gold-l);font-weight:500}
+  .hero p.lead{max-width:46ch;margin:20px 0 0;color:rgba(255,255,255,.86);font-size:1.08rem}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;padding:13px 24px;border-radius:var(--radius);border:1.5px solid transparent;font-size:1rem;cursor:pointer}
+  .btn.gold{background:var(--gold);color:#fff}
+  .btn.gold:hover{background:var(--gold-d)}
+  .btn.line{border-color:rgba(255,255,255,.45);color:#fff}
+  .btn.line:hover{background:rgba(255,255,255,.1)}
+  .hero .meta{margin-top:26px;font-size:.95rem;color:rgba(255,255,255,.72)}
+  .hero .meta a{color:#fff}
+
+  /* next gatherings panel */
+  .next{background:rgba(10,18,34,.55);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:22px 22px 8px;backdrop-filter:blur(2px)}
+  .next h2{font-size:1.1rem;margin-bottom:4px}
+  .next .sub{font-size:.85rem;color:rgba(255,255,255,.65);margin:0 0 12px}
+  .next ul{list-style:none;margin:0;padding:0}
+  .next li{padding:13px 0;border-top:1px solid rgba(255,255,255,.12)}
+  .next li.first{border-top:0;padding-top:4px}
+  .next .nm{font-family:Literata,serif;font-weight:700;font-size:1.05rem}
+  .next li.first .nm{font-size:1.4rem}
+  .next .when{color:rgba(255,255,255,.88);font-size:.95rem}
+  .next .where{font-size:.9rem;color:rgba(255,255,255,.7)}
+  .next .where a{color:var(--gold-l)}
+  .badge{display:inline-block;background:var(--gold);color:#fff;font-size:.8rem;font-weight:600;padding:2px 10px;border-radius:20px;margin-bottom:6px}
+  .badge.live{background:#2BA36F}
+
+  /* header: sliding underline */
+  nav.main a:not(.give){position:relative}
+  nav.main a:not(.give)::after{content:"";position:absolute;left:13px;right:13px;bottom:3px;height:2px;background:var(--gold-l);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+  nav.main a:not(.give):hover::after,nav.main a[aria-current="page"]::after{transform:scaleX(1)}
+  @media(max-width:820px){nav.main a:not(.give)::after{display:none}}
+
+  /* tab rail (main navigation tabs under the hero) */
+  .rail-wrap{position:relative;z-index:3;margin-top:-54px}
+  .rail-wrap + .s{padding-top:44px}
+  .rail{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px rgba(22,35,59,.16);overflow:hidden}
+  .rt{position:relative;display:flex;flex-direction:column;gap:6px;padding:22px 22px 24px;text-decoration:none;color:var(--ink);border-left:1px solid var(--line);transition:background .2s}
+  .rt:first-child{border-left:0}
+  .rt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+  .rt:hover{background:#FBF4E4}
+  .rt:hover::after,.rt:focus-visible::after{transform:scaleX(1)}
+  .rt .ic{width:50px;height:50px;border-radius:14px;background:#F1F3F5;color:var(--night);display:grid;place-items:center;transition:background .2s,color .2s}
+  .rt:hover .ic{background:var(--gold);color:#fff}
+  .rt .ic svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .rt strong{font-family:Literata,serif;font-size:1.15rem;margin-top:6px}
+  .rt .ta{font-size:.9rem;color:var(--gold-d);font-weight:600}
+  .rt small{font-size:.9rem;color:var(--muted);line-height:1.4}
+  .rt.give{background:var(--night);color:#fff}
+  .rt.give .ic{background:var(--gold);color:#fff}
+  .rt.give .ta{color:var(--gold-l)}
+  .rt.give small{color:rgba(255,255,255,.75)}
+  .rt.give:hover{background:var(--night2)}
+  .rt.give::after{background:var(--gold-l)}
+  @media(max-width:900px){
+    .rail{grid-template-columns:1fr 1fr}
+    .rt:nth-child(3){border-left:0}
+    .rt:nth-child(n+3){border-top:1px solid var(--line)}
+  }
+  @media(max-width:480px){.rt{padding:16px 14px 18px}.rt small{display:none}.rt .ic{width:44px;height:44px}}
+
+  /* ---------- sections ---------- */
+  section.s{padding:64px 0}
+  section.s.alt{background:var(--paper)}
+  .head{margin-bottom:30px;max-width:60ch}
+  .head h2{font-size:clamp(1.7rem,4vw,2.3rem)}
+  .head .ta{color:var(--gold-d);font-weight:600;margin:4px 0 0}
+  .head p{color:var(--muted);margin:10px 0 0}
+
+  /* schedule cards */
+  .grp-title{font-family:Literata,serif;font-size:1.2rem;color:var(--gold-d);margin:34px 0 14px}
+  .grp-title:first-of-type{margin-top:0}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+  .pc{--c:#B7821A;--t:#FBF1DA;background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:12px;padding:22px 20px 14px}
+  .pc.dawn{--c:#B7821A;--t:#FBF1DA}
+  .pc.family{--c:#2A7B83;--t:#DFF1F2}
+  .pc.sunday{--c:#1F7A55;--t:#DFF1E8}
+  .pc.fast{--c:#677A2B;--t:#EAF0D6}
+  .pc.night{--c:#3B4A8C;--t:#E3E7F6}
+  .pc.communion{--c:#8C2F39;--t:#F6E0E3}
+  .pc header{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  .ic{flex:none;width:54px;height:54px;border-radius:50%;background:var(--t);color:var(--c);display:grid;place-items:center}
+  .ic svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .pc h3{font-size:1.15rem}
+  .pc .ta{margin:2px 0 0;font-size:.92rem;color:var(--c);font-weight:600}
+  .slot{position:relative;margin-top:10px;padding:11px 14px 12px;border-radius:8px;background:#F4F6F8;border-left:3px solid var(--c)}
+  .slot .when{font-size:.9rem;color:var(--muted)}
+  .slot .time{font-family:Literata,serif;font-weight:700;font-size:1.12rem}
+  .slot .loc{display:inline-block;margin-top:5px;font-size:.88rem;font-weight:500;color:var(--c);border:1px solid var(--c);border-radius:20px;padding:0 11px}
+  .slot .loc a{color:inherit}
+  .slot.today{background:var(--t)}
+  .slot.today::after{content:"Today";position:absolute;right:10px;top:10px;background:var(--c);color:#fff;font-size:.75rem;font-weight:600;padding:1px 10px;border-radius:20px}
+  .pc .gap{height:4px}
+  .note{margin-top:22px;color:var(--muted);font-size:.95rem}
+  .note a{color:var(--gold-d);font-weight:600}
+
+  /* videos */
+  .vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+  .vid h3{font-size:1.05rem;margin-top:11px}
+  .vid p{margin:3px 0 0;color:var(--muted);font-size:.93rem}
+  .lite{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;border-radius:var(--radius);overflow:hidden;cursor:pointer;background:#0F1A2E center/cover no-repeat}
+  .lite::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(183,130,26,.95)}
+  .lite::before{content:"";position:absolute;left:50%;top:50%;margin:-11px 0 0 -6px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;z-index:1}
+  .lite:hover::after{background:var(--gold-d)}
+  .lite iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .more{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn.dark{background:var(--night);color:#fff}
+  .btn.dark:hover{background:var(--night2)}
+  .btn.outline{border-color:var(--ink);color:var(--ink)}
+  .btn.outline:hover{background:var(--ink);color:#fff}
+
+  /* verse */
+  .verse{background:var(--paper)}
+  .verse .wrap{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:start;max-width:860px}
+  .verse .bar{width:6px;align-self:stretch;background:var(--gold);border-radius:3px}
+  .verse blockquote{margin:0;font-family:Literata,serif;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.5}
+  .verse .tamil{font-family:"Hind Madurai",sans-serif;font-size:clamp(1.1rem,2.5vw,1.35rem);color:var(--gold-d);margin-bottom:14px}
+  .verse cite{display:block;margin-top:14px;font-family:"Hind Madurai",sans-serif;font-size:.95rem;color:var(--muted);font-style:normal}
+
+  /* explore */
+  .explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));border-top:2px solid var(--ink)}
+  .explore a{display:block;text-decoration:none;padding:20px 22px 20px 0;border-bottom:1px solid var(--line)}
+  .explore a:hover strong{color:var(--gold-d);text-decoration:underline}
+  .explore .ta{display:block;color:var(--muted);font-size:.9rem}
+  .explore strong{font-family:Literata,serif;font-size:1.1rem}
+  .explore small{display:block;color:var(--muted);font-size:.9rem;margin-top:2px}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .gal figure{margin:0}
+  .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);background:#d9dfe5}
+  .gal figcaption{font-size:.9rem;color:var(--muted);margin-top:7px}
+
+  /* ways to join */
+  .ways{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+  .ways>div{padding:6px 30px 6px 30px;border-left:1px solid var(--line)}
+  .ways>div:first-child{padding-left:0;border-left:0}
+  .ways h3{font-size:1.25rem;margin-bottom:8px}
+  .ways p{color:#2A3750;margin:0 0 14px}
+  .ways a.l{font-weight:600;color:var(--gold-d)}
+  @media(max-width:800px){
+    .ways{grid-template-columns:1fr;gap:26px}
+    .ways>div,.ways>div:first-child{padding:0 0 0 18px;border-left:3px solid var(--gold)}
+  }
+
+  /* connect */
+  .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+  .links a{display:block;text-decoration:none;background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:15px 18px}
+  .links a:hover{border-color:var(--gold)}
+  .links strong{display:block;font-family:Literata,serif}
+  .links span{font-size:.9rem;color:var(--muted)}
+
+  /* footer */
+  footer.foot{background:var(--night);color:rgba(255,255,255,.82);padding:44px 0 90px;font-size:.95rem}
+  footer.foot .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+  @media(max-width:760px){footer.foot .wrap{grid-template-columns:1fr}}
+  footer.foot b{color:#fff;font-family:Literata,serif;font-size:1.1rem;display:block;margin-bottom:6px}
+  footer.foot a{color:var(--gold-l)}
+  footer.foot .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.14);padding-top:18px;font-size:.88rem;color:rgba(255,255,255,.6)}
+
+  /* mobile bottom bar */
+  .bar-m{display:none}
+  @media(max-width:700px){
+    .bar-m{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));gap:8px}
+    .bar-m a{text-align:center;text-decoration:none;font-weight:600;padding:11px;border-radius:8px;font-size:.97rem}
+    .bar-m .w{background:var(--ok);color:#fff}
+    .bar-m .g{background:var(--gold);color:#fff}
+    footer.foot{padding-bottom:100px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 
 <body>
-  <div class="site">
-<h1>Ophel Ministry</h1>
+<a class="skip" href="#main">Skip to content</a>
 
-    <!-- HEADER -->
-    <header class="header">
-      <div class="brand-area">
-     <div class="logo-wrap">
-<a href="index.html">
-    <img src="logo.jpg" alt="Ophel Ministry Logo" class="logo-img">
-  </a>
-</div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt="Ophel Ministry logo">Ophel Ministry</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="main" id="menu" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="prayer.html">Prayer Sessions</a>
+      <a href="Findus.html">Find Us</a>
+      <a class="give" href="donate.html">Give</a>
+    </nav>
+  </div>
+</header>
 
+<main id="main">
 
-
-        <div class="church-info">
-          <h1>Ophel Ministry</h1>
-          <h2>Prayer • Worship • Word • Fellowship</h2>
-          <p class="address">Illayamuthoor road,Moondradaipu,Tirunelveli,India</p>
-          <p class="contact">
-            <strong>Prayer Line:</strong> +91 8610536522, 9994660566
-            <p><strong>Email:</strong>churchofophel@gmail.com
-          </p>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Gain life;<br>Bring to life</h1>
+        <p class="ta">உயிர் பெறு; உயிர் பெறச் செய்</p>
+        <p class="lead">Join us each week for prayer, worship, biblical encouragement and fellowship. Everyone is welcome at Ophel Ministry, Tirunelveli.</p>
+        <div class="cta">
+          <a class="btn gold" href="https://wa.me/919994660566?text=Praise%20the%20Lord.%20I%20would%20like%20to%20share%20a%20prayer%20request." target="_blank" rel="noopener">Send a prayer request</a>
+          <a class="btn line" href="donate.html">Give to the ministry</a>
         </div>
+        <p class="meta">Prayer line: <a href="tel:+918610536522">+91 86105 36522</a> or <a href="tel:+919994660566">99946 60566</a></p>
       </div>
 
-      <div class="welcome-bar">
-        Welcome to our ministry — A place to pray, grow and serve together
+      <aside class="next" aria-labelledby="nextH">
+        <h2 id="nextH">Coming up</h2>
+        <p class="sub">Times are India Standard Time</p>
+        <ul id="nextList" aria-live="polite">
+          <li class="first"><span class="nm">Early morning prayer</span><br><span class="when">Monday to Saturday, 5:15 AM</span></li>
+          <li><span class="nm">Sunday service</span><br><span class="when">7:00 AM Maruthadiyoor, 11:00 AM Moondradaippu</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= TAB RAIL ================= -->
+  <div class="rail-wrap">
+    <div class="wrap">
+      <nav class="rail" aria-label="Main sections">
+        <a class="rt" href="About.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.500v.01"/></svg></span><strong>About us</strong><span class="ta">எங்களைப் பற்றி</span><small>Our story since 2010</small></a>
+        <a class="rt" href="prayer.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.500c.800 3.800 5 5.700 5 10.500a5 5 0 0 1-10 0c0-2 1-3.500 2-4.500.100 2 1 2.700 2 2.700.200-3.200-.800-5.200 1-8.700z"/></svg></span><strong>Prayer sessions</strong><span class="ta">ஜெப கூட்டங்கள்</span><small>Daily, weekly and monthly</small></a>
+        <a class="rt" href="Findus.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.200 7-12a7 7 0 1 0-14 0c0 5.800 7 12 7 12zM12 12.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/></svg></span><strong>Find us</strong><span class="ta">எங்கள் இடங்கள்</span><small>Churches, maps and directions</small></a>
+        <a class="rt give" href="donate.html"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.500-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 10c0 5.500-8 11-8 11z"/></svg></span><strong>Give</strong><span class="ta">காணிக்கை</span><small>Offerings by UPI with receipt</small></a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ================= SCHEDULE ================= -->
+  <section class="s" id="times">
+    <div class="wrap">
+      <div class="head">
+        <h2>Prayer and service times</h2>
+        <p class="ta">ஜெப நேரங்கள்</p>
+        <p>Every gathering is open to all. Times are India Standard Time.</p>
       </div>
-    </header>
 
-    <!-- HERO -->
-    <main>
-  <nav style="display: flex; justify-content: center; align-items: center; background-color: #111; padding: 10px 0; border-radius: 8px; font-family: 'Segoe UI', Arial, sans-serif; box-shadow: 0 4px 6px rgba(0,0,0,0.1); flex-wrap: wrap; gap: 8px;">
-    <a href="index.html" style="color: #fff; text-decoration: none; padding: 10px 20px; font-weight: 600; border-radius: 5px; background-color: #222; transition: background 0.3s; font-size: 14px; letter-spacing: 0.5px;">Home</a>
-    <a href="About.html" style="color: #fff; text-decoration: none; padding: 10px 20px; font-weight: 600; border-radius: 5px; background-color: #222; transition: background 0.3s; font-size: 14px; letter-spacing: 0.5px;">About Us</a>
-    <a href="prayer.html" style="color: #fff; text-decoration: none; padding: 10px 20px; font-weight: 600; border-radius: 5px; background-color: #222; transition: background 0.3s; font-size: 14px; letter-spacing: 0.5px;">Prayer Sessions</a>
-    <a href="Findus.html" style="color: #fff; text-decoration: none; padding: 10px 20px; font-weight: 600; border-radius: 5px; background-color: #222; transition: background 0.3s; font-size: 14px; letter-spacing: 0.5px;">Find Us</a>
-    <a href="donate.html" style="color: #fff; text-decoration: none; padding: 10px 20px; font-weight: 600; border-radius: 5px; background-color: #B7821A; transition: background 0.3s; font-size: 14px; letter-spacing: 0.5px;">Give</a>
-</nav>
-    
-</nav>
+      <h3 class="grp-title">Every week</h3>
+      <div class="cards">
 
-      <section class="hero">
-        <div class="hero-content">
-          <p class="eyebrow">WELCOME TO OUR ONLINE MINISTRY</p>
-          <h2>Faith That Connects Us</h2>
-          <p>
-            Join us each week for prayer, worship, biblical encouragement
-            and fellowship. Everyone is welcome.
-          </p>
-
-          <div class="service-times" id="times">
-            <div class="service-card">
-              <span class="service-icon">◷</span>
-              <strong>Earyly Morning Prayer</strong>
-              <span>Monday - Saturday 5.15am-6.00am</span>
-              <strong>Special Family Blessing Prayer</strong>
-              <span>Tuesday 4.00am - 6.00am</span></div></div>
-              <div class="service-times">
-            <div class="service-card">
-              <span class="service-icon">◷</span>
-           <strong>Fasting Prayer</strong>
-              <span>1st Friday 10.30 am @Moondradaippu</span>
-              <span>2nd Friday 10.30 am @Maruthadiyoor</span></div></div>
-            <div class="service-times">
-            <div class="service-card">
-              <span class="service-icon">◷</span>  
-              <strong>Whole Night Prayer</strong><span>2nd Friday 9.00pm @Maruthadiyoor</span>
-                <span>3rd Friday 10.30pm @Moondradaippu</span>
-            </div>
-            <div class="service-card">
-              <span class="service-icon">◷</span>
-              <strong>Communion Service </strong>
-               <span>1st Sunday • 11.00  AM @Moondradaippu</span>
-              <span> 7.00 AM @Maruthadiyoor</span>
-            </div>
-            <div class="service-card">
-              <span class="service-icon">◷</span>
-            <strong>Sunday Service </strong>
-            <span>7.00am -9am @ Maruthadiyoor</span>
-              <span>11.00am - 12pm @ Moondradaippu</span>
-            <span class="service-icon"></span></div>
-
-            <div class="service-card">
-              <span class="service-icon">◷</span>
-              <strong>Online Prayer</strong>
-              <span>Monday - Saturday 5:15am - 6.00 am</span>
-            </div>
+        <article class="pc dawn">
+          <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 18h18M8 21h8M6 18a6 6 0 0 1 12 0M12 6.5v2.5M5.2 11.2l1.8 1.8M18.8 11.2 17 13M2.5 15h2M19.5 15h2"/></svg></span><div><h3>Early morning prayer</h3><p class="ta">அதிகாலை ஜெபம்</p></div></header>
+          <div class="slot" data-d="1,2,3,4,5,6">
+            <div class="when">Monday to Saturday</div>
+            <div class="time">5:15 AM to 6:00 AM</div>
+            <span class="loc">Also online. <a href="https://wa.me/918610536522?text=Please%20share%20the%20online%20prayer%20link." target="_blank" rel="noopener">Get the link</a></span>
           </div>
-        </div>
-      </section>
-
-   <!--   
-      <section class="feature-banner">
-        <!-- Replace this box with your ministry banner/image -->
-       <!-- <div class="banner-placeholder">
-          <span>MINISTRY BANNER</span>
-          <small>Licensed</small>
-        </div>
-      </section> 
-    -->
-
-   
-<!-- VIDEO SECTION -->
-<section class="section-block">
-  <div class="section-heading">
-    <span></span>
-    <h2>Ministry Sessions</h2>
-    <span></span>
-  </div>
-
-  <p class="section-intro">
-    Watch recent prayer meetings, worship sessions and ministry messages.
-  </p>
-
-  <div class="video-grid">
-        <article class="video-card">
-      <div class="video-frame">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/I3Rig-E8Qxo?si=de5Vy7xNCj0a4Quz" 
-          title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-    
-          </iframe>
-      </div>
-
-     <h3>Song </h3>
-        </article>
-    <!-- VIDEO 1 (Placeholder) -->
-  <!--  <article class="video-card">
-      <div class="video-frame">
-        <iframe
-          src="https://www.youtube.com/embed/YOUR_VIDEO_ID_1"
-          title="Latest Ministry Session"
-          loading="lazy"
-          allowfullscreen>
-        </iframe>
-      </div>
-      <h3>Weekly Prayer Gathering</h3>
-      <p>Watch the latest prayer and encouragement session.</p>
-    </article>-->
-
-    <!-- VIDEO 2 (YOUR SPECIFIC YOUTUBE VIDEO) -->
-    <article class="video-card">
-      <div class="video-frame">
-        <iframe 
-          src="https://www.youtube.com/embed/grsZUTeeQ48?si=Jx1pDRAHjArPvoT3"
-          title="YouTube video player" 
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-          referrerpolicy="strict-origin-when-cross-origin" 
-          loading="lazy"
-          allowfullscreen>
-        </iframe>
-      </div>
-      <h3>Worship &amp; Word</h3>
-      <p>A time of youth meeting, teaching and spiritual encouragement.</p>
-    </article>
-    <article class="video-card">
-      <div class="video-frame">
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/RNi7v7Rjk0A?si=PXgkWeDAUR2raLsn" 
-          title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-          referrerpolicy="strict-origin-when-cross-origin" 
-          allowfullscreen>
-          
-      </iframe>
-      </div>
-      <h3>"Sermon"</h3>
-    </article>
-
-    <!-- VIDEO 3 (Placeholder) -->
-    <article class="video-card">
-      <div class="video-frame">
-        <iframe
-          src="https://www.youtube.com/embed/YOUR_VIDEO_ID_2"
-          title="Worship and Word Session"
-          loading="lazy"
-          allowfullscreen>
-        </iframe>
-      </div>
-      <h3>Worship &amp; Word</h3>
-      <p>A time of worship, teaching and spiritual encouragement.</p>
-    </article>
-
-  </div> <!-- End of video-grid -->
-</section>
-
-
-      <!-- QUICK LINKS -->
-      <section class="quick-links-section">
-        <div class="section-heading">
-          <span></span>
-          <h2>Explore Our Ministry</h2>
-          <span></span>
-        </div>
-
-       <!-- <div class="quick-links">
-          <a href="#messages" class="quick-link">
-            <span class="link-icon">✦</span>
-            <span class="tamil">வாராந்திர செய்திகள்</span>
-            <strong>Weekly Messages</strong>
-          </a>-->
-
-          <a href="#times" class="quick-link">
-            <span class="link-icon">✧</span>
-            <span class="tamil">ஜெப நேரங்கள்</span>
-            <strong>Prayer Schedule</strong>
-          </a>
-
-          <a href="#vision" class="quick-link">
-            <span class="link-icon">♡</span>
-            <span class="tamil">தரிசனம்</span>
-            <strong>Our Vision</strong>
-          </a>
-
-          <a href="#ministries" class="quick-link">
-            <span class="link-icon">✚</span>
-            <span class="tamil">ஊழியங்கள்</span>
-            <strong>Ministries</strong>
-          </a>
-
-          <!--<a href="#testimonies" class="quick-link">
-            <span class="link-icon">★</span>
-            <span class="tamil">சாட்சிகள்</span>
-            <strong>Testimonies</strong>
-          </a>-->
-
-          <a href="notes.html" class="quick-link">
-            <span class="link-icon">▤</span>
-            <span class="tamil">செய்தி குறிப்புகள்</span>
-            <strong>Message Notes</strong>
-          </a>
-
-          <!--<a href="#outreach" class="quick-link">
-            <span class="link-icon">◉</span>
-            <span class="tamil">வெளிச்சேவை</span>
-            <strong>Outreach</strong>
-          </a>-->
-
-          <a href="#gallery" class="quick-link">
-            <span class="link-icon">▣</span>
-            <span class="tamil">புகைப்படங்கள்</span>
-            <strong>Photo Gallery</strong>
-          </a>
-
-          <a href="songs.html" class="quick-link">
-            <span class="link-icon">↓</span>
-            <span class="tamil">பாடல்</span>
-            <strong>Songs </strong>
-          </a>
-
-          <a href="videos.html" class="quick-link">
-            <span class="link-icon">↓</span>
-            <span class="tamil"></span>
-            <strong>Session Videos</strong>
-          </a>
-        </div>
-      </section>
-
-      <!-- INFORMATION CARDS -->
-      <section class="info-grid">
-
-        <article id="vision" class="info-card">
-          <div class="info-icon">✦</div>
-          <h2>Our Vision</h2>
-          <p>
-            Gain life ;
-Bring to life
-          </p>
-          <p>உயிர் பெறு; உயிர் பெறச் செய் </p>
-          <!--<a href="#contact">Learn More →</a>-->
         </article>
 
-        <article id="prayer" class="info-card">
-          <div class="info-icon">🙏</div>
-          <h2>Prayer Sessions</h2>
-          <p>
-            எங்கள் வழக்கமான ஜெப கூட்டங்களிலும் ஆன்லைன் ஜெப கூட்டங்களிலும் கலந்துகொள்ளுங்கள். உங்கள் ஜெப தேவையை பகிரவும் 8610536522.
-          </p>
-         <!-- <a href="#contact">Send Prayer Request →</a>-->
+        <article class="pc family">
+          <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="7.5" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2.5 20c0-3.4 2.7-6 6-6s6 2.6 6 6M15.5 14.4c3.2-.3 6 1.4 6 5.1"/></svg></span><div><h3>Family blessing prayer</h3><p class="ta">குடும்ப ஆசீர்வாத ஜெபம்</p></div></header>
+          <div class="slot" data-d="2">
+            <div class="when">Every Tuesday</div>
+            <div class="time">4:00 AM to 6:00 AM</div>
+            <span class="loc">Special prayer for families</span>
+          </div>
         </article>
 
-        <article id="ministries" class="info-card">
-          <div class="info-icon">♡</div>
-          <h2>Our Ministries</h2>
-          <p>
-            Explore worship.
-          </p>
-          <a href="#contact">View Ministries →</a>
+        <article class="pc sunday">
+          <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 1.5v4M10 3.5h4M5 21V11.5l7-5.5 7 5.5V21zM10 21v-5.5h4V21"/></svg></span><div><h3>Sunday service</h3><p class="ta">ஞாயிறு ஆராதனை</p></div></header>
+          <div class="slot" data-d="0" data-skip="1">
+            <div class="when">Every Sunday</div>
+            <div class="time">7:00 AM to 9:00 AM</div>
+            <span class="loc">Maruthadiyoor</span>
+          </div>
+          <div class="slot" data-d="0" data-skip="1">
+            <div class="when">Every Sunday</div>
+            <div class="time">11:00 AM to 12:00 PM</div>
+            <span class="loc">Moondradaippu</span>
+          </div>
+          <div class="gap"></div>
+        </article>
+      </div>
+
+      <h3 class="grp-title">Every month</h3>
+      <div class="cards">
+
+        <article class="pc fast">
+          <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22V6M12 6c-1.6-1-2.2-2.6-2.2-4.2 1.6 1 2.2 2.600 2.2 4.200zM12 6c1.600-1 2.200-2.600 2.200-4.200-1.600 1-2.200 2.600-2.200 4.200zM12 12c-3.300 0-4.800-2.100-4.800-4.800 3.300 0 4.800 2.100 4.800 4.800zM12 12c3.300 0 4.800-2.100 4.800-4.800-3.300 0-4.800 2.100-4.800 4.800zM12 18c-3.300 0-4.800-2.100-4.800-4.800 3.300 0 4.800 2.100 4.800 4.800zM12 18c3.300 0 4.800-2.100 4.800-4.800-3.300 0-4.800 2.100-4.800 4.800z"/></svg></span><div><h3>Fasting prayer</h3><p class="ta">உபவாச ஜெபம்</p></div></header>
+          <div class="slot" data-d="5" data-nth="1">
+            <div class="when">1st Friday</div>
+            <div class="time">10:30 AM</div>
+            <span class="loc">Moondradaippu</span>
+          </div>
+          <div class="slot" data-d="5" data-nth="2">
+            <div class="when">2nd Friday</div>
+            <div class="time">10:30 AM</div>
+            <span class="loc">Maruthadiyoor</span>
+          </div>
+          <div class="gap"></div>
         </article>
 
-      </section>
+        <article class="pc night">
+          <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.500 14.500A8.500 8.500 0 0 1 9.500 3.500a8.500 8.500 0 1 0 11 11zM17 3v3.500M15.250 4.750h3.500M20 8.500v2M19 9.500h2"/></svg></span><div><h3>Whole night prayer</h3><p class="ta">இரவு முழுவதும் ஜெபம்</p></div></header>
+          <div class="slot" data-d="5" data-nth="2">
+            <div class="when">2nd Friday</div>
+            <div class="time">9:00 PM</div>
+            <span class="loc">Maruthadiyoor</span>
+          </div>
+          <div class="slot" data-d="5" data-nth="3">
+            <div class="when">3rd Friday</div>
+            <div class="time">10:30 PM</div>
+            <span class="loc">Moondradaippu</span>
+          </div>
+          <div class="gap"></div>
+        </article>
 
-      <!-- SOCIAL MEDIA -->
-      <section class="social-section" id="contact">
-        <div class="section-heading">
-          <span></span>
-          <h2>Connect With Us</h2>
-          <span></span>
+        <article class="pc communion">
+          <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.500 3h11v5a5.500 5.500 0 0 1-11 0zM12 13.500V19M8 21.500h8M6.500 7h11"/></svg></span><div><h3>Communion service</h3><p class="ta">திருவிருந்து ஆராதனை</p></div></header>
+          <div class="slot" data-d="0" data-nth="1">
+            <div class="when">1st Sunday</div>
+            <div class="time">7:00 AM</div>
+            <span class="loc">Maruthadiyoor</span>
+          </div>
+          <div class="slot" data-d="0" data-nth="1">
+            <div class="when">1st Sunday</div>
+            <div class="time">11:00 AM</div>
+            <span class="loc">Moondradaippu</span>
+          </div>
+          <div class="gap"></div>
+        </article>
+      </div>
+
+      <p class="note">Questions about any gathering? <a href="https://wa.me/918610536522?text=Praise%20the%20Lord" target="_blank" rel="noopener">Message us on WhatsApp</a> or call <a href="tel:+918610536522">+91 86105 36522</a>.</p>
+    </div>
+  </section>
+
+  <!-- ================= VIDEOS ================= -->
+  <section class="s alt" id="videos">
+    <div class="wrap">
+      <div class="head">
+        <h2>Ministry sessions</h2>
+        <p>Watch recent prayer meetings, worship sessions and ministry messages.</p>
+      </div>
+
+      <div class="vids">
+        <article class="vid">
+          <button class="lite" type="button" data-id="I3Rig-E8Qxo" aria-label="Play video: Song" style="background-image:url('https://i.ytimg.com/vi/I3Rig-E8Qxo/hqdefault.jpg')"></button>
+          <h3>Song</h3>
+        </article>
+        <article class="vid">
+          <button class="lite" type="button" data-id="grsZUTeeQ48" aria-label="Play video: Worship and Word" style="background-image:url('https://i.ytimg.com/vi/grsZUTeeQ48/hqdefault.jpg')"></button>
+          <h3>Worship &amp; Word</h3>
+          <p>A time of youth meeting, teaching and spiritual encouragement.</p>
+        </article>
+        <article class="vid">
+          <button class="lite" type="button" data-id="RNi7v7Rjk0A" aria-label="Play video: Sermon" style="background-image:url('https://i.ytimg.com/vi/RNi7v7Rjk0A/hqdefault.jpg')"></button>
+          <h3>Sermon</h3>
+        </article>
+      </div>
+
+      <div class="more">
+        <a class="btn dark" href="videos.html">All session videos</a>
+        <a class="btn outline" href="http://www.youtube.com/@ophelchurch5186/" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VERSE ================= -->
+  <section class="s verse" id="vision">
+    <div class="wrap">
+      <div class="bar" aria-hidden="true"></div>
+      <div>
+        <p class="tamil">தரிசன வசனம்</p>
+        <blockquote>
+          Rescue those who are being taken away to death; hold back those who are stumbling to the slaughter.
+          <cite>Proverbs 24:11 / நீதிமொழிகள் 24:11</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPLORE ================= -->
+  <section class="s" id="ministries">
+    <div class="wrap">
+      <div class="head">
+        <h2>Explore our ministry</h2>
+      </div>
+      <div class="explore">
+        <a href="notes.html"><span class="ta">செய்தி குறிப்புகள்</span><strong>Message notes</strong><small>Read and download sermon notes</small></a>
+        <a href="songs.html"><span class="ta">பாடல்</span><strong>Songs</strong><small>Worship songs and lyrics</small></a>
+        <a href="videos.html"><span class="ta">காணொளிகள்</span><strong>Session videos</strong><small>Watch past prayer sessions</small></a>
+        <a href="#gallery"><span class="ta">புகைப்படங்கள்</span><strong>Photo gallery</strong><small>Moments from our ministry</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALLERY ================= -->
+  <section class="s alt" id="gallery">
+    <div class="wrap">
+      <div class="head">
+        <h2>Photo gallery</h2>
+        <p class="ta">புகைப்படங்கள்</p>
+      </div>
+      <div class="gal" id="galGrid">
+        <figure><img loading="lazy" src="images/ophel-garden.jpg" alt="Ophel garden church campus at Moondradaippu" onerror="this.closest('figure').remove()"><figcaption>Ophel garden, Moondradaippu</figcaption></figure>
+        <figure><img loading="lazy" src="ophl.png" alt="Ophel Prayer Tent at Maruthadiyoor" onerror="this.closest('figure').remove()"><figcaption>Ophel Prayer Tent, Maruthadiyoor</figcaption></figure>
+        <figure><img loading="lazy" src="images/early-fellowship-1.jpg" alt="Inaugural fellowship assembly in 2010" onerror="this.closest('figure').remove()"><figcaption>Inaugural fellowship, 2010</figcaption></figure>
+        <figure><img loading="lazy" src="images/village-outreach.jpg" alt="Village outreach community distribution" onerror="this.closest('figure').remove()"><figcaption>Village outreach</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WAYS TO JOIN ================= -->
+  <section class="s" id="join">
+    <div class="wrap">
+      <div class="head">
+        <h2>Walk with us</h2>
+        <p>Three simple ways to be part of the work.</p>
+      </div>
+      <div class="ways">
+        <div>
+          <h3>Pray with us</h3>
+          <p>Share your need and we will pray. Join the dawn prayer in person or online.</p>
+          <a class="l" href="https://wa.me/919994660566?text=Praise%20the%20Lord.%20I%20would%20like%20to%20share%20a%20prayer%20request." target="_blank" rel="noopener">Send a prayer request</a>
         </div>
+        <div>
+          <h3>Give</h3>
+          <p>Offerings, tithes and mission gifts by UPI, GPay, PhonePe or Paytm, with a receipt.</p>
+          <a class="l" href="donate.html">Give online</a>
+        </div>
+        <div>
+          <h3>Visit us</h3>
+          <p>Worship with us on Sunday at Maruthadiyoor or Moondradaippu. You are welcome.</p>
+          <a class="l" href="Findus.html">Find our churches</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <p class="section-intro">
-          Stay connected with our latest updates, live sessions and ministry news.
-        </p>
+  <!-- ================= CONNECT ================= -->
+  <section class="s" id="contact">
+    <div class="wrap">
+      <div class="head">
+        <h2>Connect with us</h2>
+        <p>Stay connected with our latest updates, live sessions and ministry news.</p>
+      </div>
+      <div class="links">
+        <a href="http://www.youtube.com/@ophelchurch5186/" target="_blank" rel="noopener"><strong>YouTube</strong><span>Subscribe for live services</span></a>
+        <a href="https://www.facebook.com/share/19MY8LEw22/" target="_blank" rel="noopener"><strong>Facebook</strong><span>Follow our ministry</span></a>
+        <a href="https://www.instagram.com/ophel_church/" target="_blank" rel="noopener"><strong>Instagram</strong><span>Follow our ministry</span></a>
+        <a href="https://ig.me/m/ophel_church" target="_blank" rel="noopener"><strong>Instagram message</strong><span>Text us on Instagram</span></a>
+        <a href="https://wa.me/919994660566" target="_blank" rel="noopener"><strong>WhatsApp</strong><span>Prayer requests: 99946 60566</span></a>
+        <a href="mailto:churchofophel@gmail.com"><strong>Email</strong><span>churchofophel@gmail.com</span></a>
+      </div>
+    </div>
+  </section>
 
-       
+</main>
 
-
-  
-        <!-- Gmail Button Block -->
-<!--<div class="social-links">
- <!--  <tr>
-  <td align="center" bgcolor="#EA4335" style="border-radius: 8px; padding: 12px 15px;">
-    CHANGE YOUR EMAIL HERE inside the href="mailto:..." -->
-   <!-- <a href="ophelministry@://gmail.com" target="_blank" rel="noopener"  class="social gmail" >
-     <span></span>
-      <strong>Gmail</strong>
-      <small>Connect with our id: ophelminsitry@gmail.com</small> 
-      -->
-          <!-- Email Envelope Symbol -->
-          
-       <!--  <div style="display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; margin: 20px auto; max-width: 10000px;">
-     <div class="social-links">
-     <a href="http://www.youtube.com/@ophelchurch5186/" target="_blank" rel="noopener" class="social youtube">
-    <span>▶</span>
-    <strong>YouTube</strong>
-    <small>Subscribe for Live Services</small>
-  </a>
-</div>
-            <div class="social-links">
-          <a href="https://www.facebook.com/share/19MY8LEw22/" target="_blank" rel="noopener" class="social facebook">
-            <span>f</span>
-            <strong>Facebook</strong>
-            <small>Follow our ministry</small>
-          </a>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <b>Ophel Ministry</b>
+      Prayer, Worship, Word and Fellowship<br>
+      Illayamuthoor Road, Moondradaippu, Tirunelveli, India
+    </div>
+    <div>
+      <b>Prayer line</b>
+      <a href="tel:+918610536522">+91 86105 36522</a><br>
+      <a href="tel:+919994660566">+91 99946 60566</a>
+    </div>
+    <div>
+      <b>Pages</b>
+      <a href="About.html">About us</a><br>
+      <a href="prayer.html">Prayer sessions</a><br>
+      <a href="Findus.html">Find us</a><br>
+      <a href="donate.html">Give</a>
+    </div>
+    <p class="copy">&copy; Ophel Ministry. Since 2010. All rights reserved.</p>
   </div>
-            
-  <div class="social-links">
-          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social instagram">
-            <span>◎</span>
-            <strong>Instagram</strong>
-            <small>See our updates</small>
-          </a>
-  </div>
-           <div class="socila-links">
-           <a href="mailto:ophelministry@gmail.com" style="display: inline-flex; align-items: center; gap: 8px; background-color: #D14836; color: white; padding: 12px 25px; border-radius: 5px; text-decoration: none; font-weight: bold;">
-    <i class="fa-solid fa-envelope"></i> Mail
-</a>
-           </div>
-
-           <div class="social-links">
-          <a href="https://wa.me/9994660566" target="_blank" rel="noopener" class="social whatsapp">
-            <span>◉</span>
-            <strong>WhatsApp</strong>
-            <small>Message for prayer request with 9994660566</small>
-          </a>
-        </div>-->
-           <!-- SOCIAL MEDIA SECTION -->
-<section class="social-links-section">
-  <div class="social-grid-container">
-
-    <!-- YOUTUBE -->
-    <a href="http://www.youtube.com/@ophelchurch5186/" target="_blank" rel="noopener" class="social youtube"> 
-      <div class="social-icon">&#9658;</div> <!-- Or replace with an SVG / FontAwesome icon -->
-      <h3>YouTube</h3>
-      <p>Subscribe for Live Services</p>
-    </a>
-
-    <!-- FACEBOOK -->
-    <a href="https://www.facebook.com/share/19MY8LEw22/" target="_blank"  rel="noopener" class="social facebook">
-      <div class="social-icon">f</div>
-      <h3>Facebook</h3>
-      <p>Follow our ministry</p>
-    </a>
-
-<!--  <!-- EMAIL -->
-<!--<a href="mailto:ophelministry@gmail.com?subject=Hello%20Ophel%20Ministry&body=Hello%2C%20I%20would%20like%20to%20connect%20with%20you."
-   class="social email">
-  <div class="social-icon">✉</div>
-  <h3>Email</h3>
-  <p>Send us a message</p>-->
-
-
-<!-- INSTAGRAM PROFILE -->
-<a href="https://www.instagram.com/ophel_church/"
-   target="_blank" rel="noopener"
-   class="social instagram">
-  <div class="social-icon">IG</div>
-  <h3>Instagram</h3>
-  <p>Follow our ministry</p>
-</a>
-
-<!-- INSTAGRAM DIRECT MESSAGE -->
-<a href="https://ig.me/m/ophel_church"
-   target="_blank" rel="noopener"
-   class="social instagram">
-  <div class="social-icon">IG</div>
-  <h3>Message us</h3>
-  <p>Text on Instagram</p>
-</a>
-
-    <!-- WHATSAPP -->
-    <a href="https://wa.me/9994660566" target="_blank" rel="noopener" class="social whatsapp">
-      <div class="social-icon">&#128172;</div>
-      <h3>WhatsApp</h3>
-      <p>Message for prayer request<br><strong>9994660566</strong></p>
-    </a>
-
-  </div>
-</section>
-
-    <!-- Paste your Facebook button code here -->
-    <!-- Paste your Instagram button code here -->
-    <!-- Paste your WhatsApp button code here -->
-</div>
-
-   
-    </a>
- 
-
-      </section>
-      
-        
-
-    </main>
-<footer class="footer">
-    <p>Welcome to the official online platform of **ophelministry** (Ophel Ministry).</p>
-    <p>&copy; Ophel Ministry. Since 2010. All rights reserved.</p>
 </footer>
 
-  </div>
+<div class="bar-m">
+  <a class="w" href="https://wa.me/919994660566?text=Praise%20the%20Lord.%20I%20would%20like%20to%20share%20a%20prayer%20request." target="_blank" rel="noopener">Prayer request</a>
+  <a class="g" href="donate.html">Give</a>
+</div>
+
+<script>
+/* ---------- mobile menu ---------- */
+const burger = document.getElementById("burger"), menu = document.getElementById("menu");
+burger.addEventListener("click", () => {
+  const open = menu.classList.toggle("open");
+  burger.setAttribute("aria-expanded", open);
+});
+menu.addEventListener("click", e => { if (e.target.tagName === "A") { menu.classList.remove("open"); burger.setAttribute("aria-expanded", false); } });
+
+/* ---------- click-to-load YouTube (keeps the page fast) ---------- */
+document.querySelectorAll(".lite").forEach(b => b.addEventListener("click", () => {
+  const f = document.createElement("iframe");
+  f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.id + "?autoplay=1&rel=0";
+  f.title = b.getAttribute("aria-label").replace("Play video: ", "");
+  f.allow = "autoplay; encrypted-media; picture-in-picture; web-share";
+  f.allowFullscreen = true;
+  b.replaceChildren(f); b.style.backgroundImage = "none"; b.classList.add("playing");
+  b.style.cursor = "default";
+}, { once: true }));
+
+/* ---------- gallery: hide section if no photo loads ---------- */
+addEventListener("load", () => {
+  if (!document.querySelector("#galGrid figure")) document.getElementById("gallery").style.display = "none";
+});
+
+/* ---------- "Coming up": next gatherings, always in India time ---------- */
+const IST = 330 * 60000;
+const MAPS = {
+  M: "https://www.google.com/maps/dir/?api=1&destination=113+South+Illayamuthur+Road+Moondradaippu+Nanguneri+Tamil+Nadu+627152",
+  R: "https://www.google.com/maps/search/?api=1&query=V9PX%2BMH5+Maruthadiyur+Tamil+Nadu+627808"
+};
+const PLACE = { M: "Moondradaippu", R: "Maruthadiyoor", O: "Online" };
+const ONLINE = "https://wa.me/918610536522?text=Please%20share%20the%20online%20prayer%20link.";
+/* d = weekdays (0 Sun), nth = which week of the month, skip = week to leave out, dur = minutes */
+const S = [
+  { n: "Early morning prayer",    d: [1,2,3,4,5,6], h: 5,  m: 15, dur: 45,  p: "O" },
+  { n: "Family blessing prayer",  d: [2],           h: 4,  m: 0,  dur: 120, p: null },
+  { n: "Fasting prayer",          d: [5], nth: 1,   h: 10, m: 30, dur: 90,  p: "M" },
+  { n: "Fasting prayer",          d: [5], nth: 2,   h: 10, m: 30, dur: 90,  p: "R" },
+  { n: "Whole night prayer",      d: [5], nth: 2,   h: 21, m: 0,  dur: 480, p: "R" },
+  { n: "Whole night prayer",      d: [5], nth: 3,   h: 22, m: 30, dur: 420, p: "M" },
+  { n: "Communion service",       d: [0], nth: 1,   h: 7,  m: 0,  dur: 120, p: "R" },
+  { n: "Communion service",       d: [0], nth: 1,   h: 11, m: 0,  dur: 90,  p: "M" },
+  { n: "Sunday service",          d: [0], skip: 1,  h: 7,  m: 0,  dur: 120, p: "R" },
+  { n: "Sunday service",          d: [0], skip: 1,  h: 11, m: 0,  dur: 60,  p: "M" }
+];
+
+function occurrences(now) {
+  const base = new Date(now + IST), out = [];
+  for (let i = -1; i <= 40; i++) {
+    const d = new Date(Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate() + i));
+    const dow = d.getUTCDay(), nth = Math.ceil(d.getUTCDate() / 7);
+    S.forEach(s => {
+      if (!s.d.includes(dow)) return;
+      if (s.nth && s.nth !== nth) return;
+      if (s.skip && s.skip === nth) return;
+      const start = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), s.h, s.m) - IST;
+      const end = start + s.dur * 60000;
+      if (end > now) out.push({ s, start, end });
+    });
+  }
+  return out.sort((a, b) => a.start - b.start);
+}
+function dayLabel(t, now) {
+  const diff = Math.floor((t + IST) / 864e5) - Math.floor((now + IST) / 864e5);
+  if (diff <= 0) return "Today";
+  if (diff === 1) return "Tomorrow";
+  return new Date(t).toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
+}
+const fmtTime = t => new Date(t).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", hour12: true, timeZone: "Asia/Kolkata" }).toUpperCase();
+
+function renderNext() {
+  const now = Date.now(), seen = new Set(), list = [];
+  for (const o of occurrences(now)) {
+    const k = o.s.n + "|" + o.s.p;
+    if (seen.has(k)) continue;
+    seen.add(k); list.push(o);
+    if (list.length === 4) break;
+  }
+  const ul = document.getElementById("nextList");
+  ul.innerHTML = list.map((o, i) => {
+    const live = o.start <= now, mins = Math.round((o.start - now) / 60000);
+    let badge = "";
+    if (i === 0) {
+      if (live) badge = '<span class="badge live">Happening now</span><br>';
+      else if (mins < 60) badge = `<span class="badge">Starts in ${mins} min</span><br>`;
+      else if (mins < 720) badge = `<span class="badge">Starts in ${Math.floor(mins/60)} h ${mins%60} min</span><br>`;
+    }
+    const where = o.s.p === "O" ? `Online. <a href="${ONLINE}" target="_blank" rel="noopener">Get the link</a>`
+      : o.s.p ? `${PLACE[o.s.p]}. <a href="${MAPS[o.s.p]}" target="_blank" rel="noopener">Directions</a>` : "";
+    return `<li class="${i === 0 ? "first" : ""}">${badge}<span class="nm">${o.s.n}</span><br>
+      <span class="when">${dayLabel(o.start, now)}, ${fmtTime(o.start)}</span>
+      ${where ? `<br><span class="where">${where}</span>` : ""}</li>`;
+  }).join("");
+}
+renderNext();
+setInterval(renderNext, 30000);
+
+/* ---------- highlight today's gatherings in the schedule cards ---------- */
+(function(){
+  const n = new Date(Date.now() + IST), dow = n.getUTCDay(), nth = Math.ceil(n.getUTCDate() / 7);
+  document.querySelectorAll(".slot").forEach(el => {
+    if (!el.dataset.d.split(",").map(Number).includes(dow)) return;
+    if (el.dataset.nth && +el.dataset.nth !== nth) return;
+    if (el.dataset.skip && +el.dataset.skip === nth) return;
+    el.classList.add("today");
+  });
+})();
+</script>
 </body>
 </html>
