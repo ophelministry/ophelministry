@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Give | Ophel Ministry</title>
+<meta name="description" content="Give your offering, tithe or mission support to Ophel Ministry securely using UPI, GPay, PhonePe, Paytm or card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --night:#16233B;      /* deep indigo text + header */
+    --stone:#EEF1F3;      /* page background */
+    --paper:#FFFFFF;
+    --gold:#B7821A;       /* primary accent */
+    --gold-dark:#8F6410;
+    --line:#D5DBE1;
+    --muted:#5A6678;
+    --ok:#1F7A55;
+    --err:#B3261E;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--stone);color:var(--night);
+       font-family:"Hind Madurai",system-ui,sans-serif;font-size:17px;line-height:1.6}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+  /* ---------- header (matches your site's menu) ---------- */
+  header.site{background:var(--night);color:#fff;padding:14px 20px}
+  header.site .in{max-width:1080px;margin:auto;display:flex;flex-wrap:wrap;
+                  align-items:center;justify-content:space-between;gap:10px}
+  header.site .brand{display:flex;align-items:center;gap:10px;text-decoration:none;
+                     font-family:Literata,serif;font-weight:700;font-size:1.15rem}
+  header.site .brand img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+  header.site nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+  header.site nav a{text-decoration:none;font-size:.95rem;opacity:.85;padding:4px 0}
+  header.site nav a:hover,header.site nav a[aria-current]{opacity:1;color:#E9C46A}
+
+  /* ---------- layout ---------- */
+  main{max-width:1080px;margin:auto;padding:36px 20px 60px;
+       display:grid;grid-template-columns:5fr 6fr;gap:44px;align-items:start}
+  @media(max-width:860px){main{grid-template-columns:1fr;gap:28px;padding-top:24px}}
+
+  .intro h1{font-family:Literata,serif;font-size:clamp(2.1rem,5vw,3.1rem);line-height:1.12;margin:0 0 6px}
+  .intro .ta{font-size:1.25rem;color:var(--gold-dark);font-weight:600;margin:0 0 20px}
+  .intro p{max-width:46ch;color:#2A3750}
+  blockquote{margin:24px 0;padding:2px 0 2px 18px;border-left:4px solid var(--gold);
+             font-family:Literata,serif;font-size:1.05rem;line-height:1.55}
+  blockquote cite{display:block;margin-top:6px;font-family:"Hind Madurai",sans-serif;
+                  font-size:.9rem;color:var(--muted);font-style:normal}
+  .trust{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px;font-size:.95rem;color:var(--muted)}
+  .trust li{padding-left:26px;position:relative}
+  .trust li::before{content:"";position:absolute;left:2px;top:.5em;width:11px;height:6px;
+                    border-left:2.5px solid var(--ok);border-bottom:2.5px solid var(--ok);transform:rotate(-45deg)}
+
+  /* ---------- payment card ---------- */
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+        padding:26px;box-shadow:0 1px 0 rgba(22,35,59,.04)}
+  .card h2{font-family:Literata,serif;font-size:1.25rem;margin:0 0 16px}
+  fieldset{border:0;padding:0;margin:0 0 22px}
+  legend,label.l{display:block;font-weight:600;margin-bottom:8px;font-size:.98rem;padding:0}
+
+  .purposes{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+  .purposes input,.chips input{position:absolute;opacity:0;pointer-events:none}
+  .purposes label,.chips label{display:block;text-align:center;padding:10px 8px;border:1.5px solid var(--line);
+        border-radius:var(--radius);cursor:pointer;background:#fff;font-weight:500;transition:border-color .15s,background .15s}
+  .purposes label small{display:block;font-weight:400;color:var(--muted);font-size:.8rem}
+  input:checked + label{border-color:var(--gold);background:#FBF4E4}
+  input:focus-visible + label{outline:3px solid var(--gold);outline-offset:2px}
+
+  .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+  @media(max-width:420px){.chips{grid-template-columns:repeat(2,1fr)}}
+
+  .amt{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:var(--radius);
+       background:#fff;padding:0 14px}
+  .amt:focus-within{border-color:var(--gold)}
+  .amt span{font-size:1.5rem;font-family:Literata,serif;color:var(--muted)}
+  .amt input{flex:1;border:0;outline:0;font:600 1.5rem Literata,serif;padding:10px 8px;min-width:0;background:transparent;color:var(--night)}
+
+  input.t{width:100%;border:1.5px solid var(--line);border-radius:var(--radius);padding:11px 14px;font:inherit;background:#fff}
+  input.t:focus{border-color:var(--gold);outline:0}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:520px){.two{grid-template-columns:1fr}}
+
+  .err{color:var(--err);font-size:.92rem;min-height:1.3em;margin:6px 0 0}
+
+  /* UPI app buttons */
+  .apps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .app{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:var(--radius);
+       border:1.5px solid var(--line);background:#fff;font:600 1rem "Hind Madurai",sans-serif;
+       color:var(--night);cursor:pointer;text-align:left;transition:border-color .15s,transform .05s}
+  .app:hover{border-color:var(--gold)}
+  .app:active{transform:scale(.985)}
+  .app i{width:34px;height:34px;border-radius:8px;display:grid;place-items:center;
+         font:700 .8rem Literata,serif;color:#fff;font-style:normal;flex:none}
+  .app.any{grid-column:1/-1;background:var(--night);color:#fff;border-color:var(--night);justify-content:center}
+  .app.any:hover{background:#0F1A2E}
+
+  .or{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.9rem;margin:20px 0}
+  .or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* QR + copy */
+  .qrwrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  #qr{padding:10px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);line-height:0}
+  #qr img,#qr canvas{max-width:100%;height:auto}
+  .qrtext{flex:1;min-width:200px;font-size:.95rem;color:#2A3750}
+  .vpa{display:flex;gap:8px;margin-top:8px}
+  .vpa code{flex:1;background:var(--stone);border-radius:8px;padding:8px 10px;font-size:.95rem;overflow-wrap:anywhere}
+  .btn-s{border:1.5px solid var(--line);background:#fff;border-radius:8px;padding:6px 14px;font:600 .9rem "Hind Madurai",sans-serif;cursor:pointer}
+  .btn-s:hover{border-color:var(--gold)}
+
+  .rzp{width:100%;margin-top:4px;padding:13px;border-radius:var(--radius);border:1.5px solid var(--gold);
+       background:#FBF4E4;font:600 1rem "Hind Madurai",sans-serif;color:var(--gold-dark);cursor:pointer}
+  .rzp:hover{background:#F6EACB}
+
+  /* after-payment panel */
+  #after{display:none;margin-top:22px;padding:18px;border-radius:var(--radius);background:#EFF7F3;border:1px solid #BFE0D0}
+  #after.show{display:block}
+  #after h3{margin:0 0 4px;font-family:Literata,serif;font-size:1.05rem;color:var(--ok)}
+  #after p{margin:0 0 12px;font-size:.95rem}
+  .wa{display:inline-block;margin-top:10px;background:#1F7A55;color:#fff;text-decoration:none;
+      font-weight:600;padding:11px 18px;border-radius:var(--radius)}
+  .wa:hover{background:#17624386;background:#176243}
+
+
+  /* receipt */
+  #after .row{display:grid;gap:10px;margin-bottom:12px}
+  #after .sum{font-weight:600;background:#fff;border:1px solid #BFE0D0;border-radius:8px;padding:8px 12px;font-size:.95rem}
+  .go{width:100%;padding:13px;border:0;border-radius:var(--radius);background:var(--ok);color:#fff;font:600 1rem "Hind Madurai",sans-serif;cursor:pointer}
+  .go:hover{background:#176243}
+  #rwrap{display:none;margin-top:18px}
+  #rwrap.show{display:block}
+  #receipt{background:#fff;border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:8px;padding:24px 22px;color:var(--night)}
+  #receipt .rh{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:14px}
+  #receipt .rh img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+  #receipt .rh b{font-family:Literata,serif;font-size:1.15rem;display:block;line-height:1.2}
+  #receipt .rh span{font-size:.82rem;color:var(--muted);line-height:1.3;display:block}
+  #receipt h4{margin:0 0 12px;font-family:Literata,serif;font-size:1.05rem}
+  #receipt dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:7px 12px;font-size:.95rem}
+  #receipt dt{color:var(--muted)}
+  #receipt dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+  #receipt .big{font-family:Literata,serif;font-size:1.6rem;font-weight:700;color:var(--gold-dark)}
+  #receipt .words{font-size:.85rem;color:var(--muted);font-weight:400}
+  #receipt .thanks{margin:16px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+  .ract{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
+  .ract .btn-s{padding:10px}
+  @media print{
+    body *{visibility:hidden}
+    #receipt,#receipt *{visibility:visible}
+    #receipt{position:absolute;left:0;top:0;width:100%;border:1px solid #999}
+  }
+
+  .fine{font-size:.85rem;color:var(--muted);margin:18px 0 0}
+  footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 20px 40px}
+
+  .desktop-only{display:none}
+  @media(hover:hover) and (pointer:fine){.desktop-only{display:block}}
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="in">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt="" onerror="this.style.display='none'">Ophel Ministry</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="prayer.html">Prayer Sessions</a>
+      <a href="Findus.html">Find Us</a>
+      <a href="donate.html" aria-current="page">Give</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ========== left: message ========== -->
+  <section class="intro">
+    <h1>Give to the work of Ophel</h1>
+    <p class="ta">காணிக்கை செலுத்துங்கள்</p>
+    <p>Your giving keeps our prayer lines open, supports families in need and carries the word to villages around Tirunelveli. Every rupee is received with thanks.</p>
+    <blockquote>
+      Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver.
+      <cite>2 Corinthians 9:7</cite>
+    </blockquote>
+    <ul class="trust">
+      <li>Pay straight from your own UPI app. We never see your PIN.</li>
+      <li>Works with GPay, PhonePe, Paytm, BHIM and any UPI app.</li>
+      <li>Ask for a receipt on WhatsApp after you pay.</li>
+    </ul>
+  </section>
+
+  <!-- ========== right: payment ========== -->
+  <section class="card" aria-labelledby="payh">
+    <h2 id="payh">Make your offering</h2>
+
+    <fieldset>
+      <legend>What is this for?</legend>
+      <div class="purposes" id="purposes">
+        <div><input type="radio" name="purpose" id="p1" value="Offering" checked><label for="p1">Offering<small>காணிக்கை</small></label></div>
+        <div><input type="radio" name="purpose" id="p2" value="Tithe"><label for="p2">Tithe<small>தசமபாகம்</small></label></div>
+        <div><input type="radio" name="purpose" id="p3" value="Mission"><label for="p3">Mission<small>ஊழியம்</small></label></div>
+        <div><input type="radio" name="purpose" id="p4" value="Help the needy"><label for="p4">Help the needy<small>உதவி</small></label></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Amount</legend>
+      <div class="chips" id="chips">
+        <div><input type="radio" name="chip" id="c1" value="100"><label for="c1">₹100</label></div>
+        <div><input type="radio" name="chip" id="c2" value="500"><label for="c2">₹500</label></div>
+        <div><input type="radio" name="chip" id="c3" value="1000"><label for="c3">₹1,000</label></div>
+        <div><input type="radio" name="chip" id="c4" value="5000"><label for="c4">₹5,000</label></div>
+      </div>
+      <div class="amt"><span>₹</span><input id="amount" inputmode="decimal" autocomplete="off" placeholder="Other amount" aria-label="Amount in rupees"></div>
+      <p class="err" id="err" role="alert"></p>
+    </fieldset>
+
+    <div class="two" style="margin-bottom:22px">
+      <div><label class="l" for="name">Your name <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+           <input class="t" id="name" autocomplete="name" maxlength="30"></div>
+      <div><label class="l" for="phone">Phone <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+           <input class="t" id="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15"></div>
+    </div>
+
+    <legend style="padding:0;margin-bottom:8px;font-weight:600">Pay with</legend>
+    <div class="apps" id="apps"></div>
+
+    <div class="or desktop-only">or scan with any UPI app</div>
+
+    <div class="qrwrap desktop-only" id="qrblock">
+      <div id="qr" aria-label="UPI QR code"></div>
+      <div class="qrtext">
+        Open your UPI app, choose <strong>Scan</strong>, and point it at this code.
+        <div class="vpa"><code id="vpaText"></code><button class="btn-s" id="copy" type="button">Copy</button></div>
+      </div>
+    </div>
+
+    <div class="or" id="cardOr" hidden>or pay by card / net banking</div>
+    <button class="rzp" id="rzp" type="button" hidden>Pay with card, net banking or wallet</button>
+
+    <div id="after" role="status">
+      <h3 id="afterTitle">Finished paying?</h3>
+      <p>Confirm your details to get a receipt showing the amount and what you gave for.</p>
+      <div class="row">
+        <div class="sum" id="sum"></div>
+        <input class="t" id="rname" placeholder="Name on receipt" autocomplete="name" maxlength="40">
+        <input class="t" id="utr" placeholder="UPI reference / UTR from your app (optional)" inputmode="numeric" maxlength="25">
+      </div>
+      <p class="err" id="rerr" role="alert" style="margin:0 0 8px"></p>
+      <button class="go" id="mk" type="button">Get my receipt</button>
+
+      <div id="rwrap">
+        <div id="receipt">
+          <div class="rh">
+            <img src="logo.jpg" alt="" onerror="this.style.display='none'">
+            <div><b>Ophel Ministry</b><span>Illayamuthoor road, Moondradaippu, Tirunelveli, India<br>+91 8610536522 &middot; churchofophel@gmail.com</span></div>
+          </div>
+          <h4>Giving receipt</h4>
+          <dl>
+            <dt>Receipt no.</dt><dd id="r_no"></dd>
+            <dt>Date</dt><dd id="r_date"></dd>
+            <dt>Received from</dt><dd id="r_name"></dd>
+            <dt>Given for</dt><dd id="r_for"></dd>
+            <dt>Amount</dt><dd><span class="big" id="r_amt"></span><br><span class="words" id="r_words"></span></dd>
+            <dt>Payment mode</dt><dd id="r_mode"></dd>
+            <dt id="r_reft">UPI reference</dt><dd id="r_ref"></dd>
+          </dl>
+          <p class="thanks">Thank you for your gift. This receipt is prepared from the details you entered and is confirmed by the ministry against its bank record.</p>
+        </div>
+        <div class="ract">
+          <button class="btn-s" id="dlpdf" type="button">Download PDF</button>
+          <button class="btn-s" id="dlimg" type="button">Save as image</button>
+          <button class="btn-s" id="prt" type="button">Print</button>
+          <a class="btn-s" id="wa" href="#" target="_blank" rel="noopener" style="text-align:center;text-decoration:none">Send to ministry</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="fine">Mobile: tap your app and the amount is filled in for you. Computer: scan the QR code with your phone.</p>
+  </section>
+</main>
+
+<footer>© Ophel Ministry. Since 2010. Illayamuthoor road, Moondradaippu, Tirunelveli.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+/* =====================================================
+   1. EDIT THIS BLOCK ONLY
+   ===================================================== */
+const CONFIG = {
+  upiId:    "yourname@okaxis",        // <-- the ministry's UPI ID (VPA)
+  payee:    "Ophel Ministry",         // name shown in the UPI app
+  whatsapp: "919994660566",           // country code + number, no + or spaces
+  razorpayKey: "",                    // optional: "rzp_live_xxxxxxxx" to enable card/netbanking
+  minAmount: 1,
+  maxAmount: 100000                   // UPI per-transaction limit is usually ₹1 lakh
+};
+
+/* =====================================================
+   2. App list (intent package names for Android, URL schemes for iOS)
+   ===================================================== */
+const APPS = [
+  { id:"gpay",    name:"Google Pay", short:"G", color:"#1A73E8", pkg:"com.google.android.apps.nbu.paisa.user", ios:"tez://upi/pay?" },
+  { id:"phonepe", name:"PhonePe",    short:"Pe",color:"#5F259F", pkg:"com.phonepe.app",                         ios:"phonepe://pay?" },
+  { id:"paytm",   name:"Paytm",      short:"P", color:"#00B9F1", pkg:"net.one97.paytm",                         ios:"paytmmp://pay?" },
+  { id:"bhim",    name:"BHIM",       short:"B", color:"#E4572E", pkg:"in.org.npci.upiapp",                      ios:"upi://pay?" },
+  { id:"any",     name:"Pay with any UPI app", short:"", color:"", pkg:"", ios:"upi://pay?" }
+];
+
+const $ = id => document.getElementById(id);
+const isAndroid = /Android/i.test(navigator.userAgent);
+const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+const isMobile = isAndroid || isIOS;
+
+/* ---------- state helpers ---------- */
+const purpose = () => document.querySelector('input[name="purpose"]:checked').value;
+
+function getAmount(){
+  const v = parseFloat(($("amount").value || "").replace(/,/g,""));
+  return isFinite(v) ? Math.round(v*100)/100 : NaN;
+}
+function validate(show=true){
+  const a = getAmount(); let msg = "";
+  if (isNaN(a)) msg = "Enter an amount or pick one above.";
+  else if (a < CONFIG.minAmount) msg = `Minimum amount is ₹${CONFIG.minAmount}.`;
+  else if (a > CONFIG.maxAmount) msg = `Maximum amount per UPI payment is ₹${CONFIG.maxAmount.toLocaleString("en-IN")}.`;
+  if (show) $("err").textContent = msg;
+  return !msg;
+}
+function note(){
+  const n = $("name").value.trim();
+  return (purpose() + (n ? " - " + n : "")).slice(0,50);
+}
+function upiParams(withAmount=true){
+  const p = new URLSearchParams({ pa: CONFIG.upiId, pn: CONFIG.payee, cu: "INR", tn: note() });
+  if (withAmount && validate(false)) p.set("am", getAmount().toFixed(2));
+  return p.toString().replace(/\+/g,"%20");
+}
+
+/* ---------- build app buttons ---------- */
+APPS.forEach(a=>{
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "app" + (a.id==="any" ? " any" : "");
+  b.innerHTML = a.id==="any" ? a.name : `<i style="background:${a.color}">${a.short}</i>${a.name}`;
+  b.addEventListener("click", ()=>pay(a));
+  $("apps").appendChild(b);
+});
+
+function pay(app){
+  if (!validate()) { $("amount").focus(); return; }
+  if (!isMobile){
+    $("err").textContent = "On a computer, please scan the QR code below with your phone.";
+    $("qrblock").scrollIntoView({behavior:"smooth",block:"center"});
+    return;
+  }
+  const q = upiParams(true);
+  let url;
+  if (isAndroid){
+    url = app.id==="any"
+      ? "upi://pay?" + q
+      : `intent://pay?${q}#Intent;scheme=upi;package=${app.pkg};end`;
+  } else {
+    url = app.ios + q;
+  }
+  window.location.href = url;
+  savePending("UPI");
+  setTimeout(showAfter, 1500);   // reveal receipt step once the user returns
+}
+
+/* ---------- after-payment: receipt ---------- */
+const KEY = "ophel_pending_gift";
+let mode = "UPI", rcpt = null;
+
+function savePending(m){
+  mode = m;
+  try { localStorage.setItem(KEY, JSON.stringify({
+    amount:getAmount(), purpose:purpose(), name:$("name").value.trim(), phone:$("phone").value.trim(), mode:m, t:Date.now()
+  })); } catch(e){}
+}
+function loadPending(){
+  try {
+    const d = JSON.parse(localStorage.getItem(KEY) || "null");
+    if (!d || Date.now()-d.t > 6*3600*1000) return;       // ignore after 6 hours
+    $("amount").value = d.amount; $("name").value = d.name||""; $("phone").value = d.phone||"";
+    const r = [...document.querySelectorAll('input[name="purpose"]')].find(x=>x.value===d.purpose);
+    if (r) r.checked = true;
+    mode = d.mode || "UPI";
+    showAfter();
+  } catch(e){}
+}
+function showAfter(){
+  $("after").classList.add("show");
+  $("rname").value = $("rname").value || $("name").value;
+  updateSum();
+}
+function updateSum(){
+  const a = getAmount();
+  $("sum").textContent = isNaN(a) ? "Enter the amount above" : `${purpose()}: ₹${a.toLocaleString("en-IN",{minimumFractionDigits:a%1?2:0})}`;
+}
+function inWords(n){
+  const a=["","One","Two","Three","Four","Five","Six","Seven","Eight","Nine","Ten","Eleven","Twelve","Thirteen","Fourteen","Fifteen","Sixteen","Seventeen","Eighteen","Nineteen"];
+  const b=["","","Twenty","Thirty","Forty","Fifty","Sixty","Seventy","Eighty","Ninety"];
+  const two=x=>x<20?a[x]:b[Math.floor(x/10)]+(x%10?" "+a[x%10]:"");
+  const three=x=>(x>=100?a[Math.floor(x/100)]+" Hundred"+(x%100?" ":""):"")+(x%100?two(x%100):"");
+  let r=Math.floor(n), p=Math.round((n-r)*100), s="";
+  const cr=Math.floor(r/1e7); r%=1e7; const lk=Math.floor(r/1e5); r%=1e5; const th=Math.floor(r/1e3); r%=1e3;
+  if(cr)s+=three(cr)+" Crore "; if(lk)s+=two(lk)+" Lakh "; if(th)s+=two(th)+" Thousand "; if(r)s+=three(r);
+  s=s.trim()||"Zero";
+  return "Rupees "+s+(p?" and "+two(p)+" Paise":"")+" Only";
+}
+function receiptNo(){
+  const d=new Date(), p=x=>String(x).padStart(2,"0");
+  return `OM-${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}-${Math.floor(1000+Math.random()*9000)}`;
+}
+function makeReceipt(){
+  const a = getAmount(), name = $("rname").value.trim();
+  if (!validate(false)) { $("rerr").textContent = "Please enter the amount you paid in the form above."; return; }
+  if (!name) { $("rerr").textContent = "Please enter the name for the receipt."; $("rname").focus(); return; }
+  $("rerr").textContent = "";
+  const utr = $("utr").value.trim();
+  rcpt = rcpt && rcpt.amount===a && rcpt.purpose===purpose() ? rcpt : { no: receiptNo(), at: new Date() };
+  Object.assign(rcpt, { amount:a, purpose:purpose(), name, utr });
+
+  $("r_no").textContent = rcpt.no;
+  $("r_date").textContent = rcpt.at.toLocaleString("en-IN",{dateStyle:"long",timeStyle:"short"});
+  $("r_name").textContent = name;
+  $("r_for").textContent = purpose();
+  $("r_amt").textContent = "₹" + a.toLocaleString("en-IN",{minimumFractionDigits:a%1?2:0});
+  $("r_words").textContent = inWords(a);
+  $("r_mode").textContent = mode==="Razorpay" ? "Card / Net banking / Wallet" : "UPI";
+  $("r_reft").textContent = mode==="Razorpay" ? "Payment ID" : "UPI reference";
+  $("r_ref").textContent = utr || "Not provided";
+  $("rwrap").classList.add("show");
+  $("afterTitle").textContent = "Your receipt is ready";
+  $("rwrap").scrollIntoView({behavior:"smooth",block:"nearest"});
+  updateWA();
+  try { localStorage.removeItem(KEY); } catch(e){}
+}
+function updateWA(){
+  if (!rcpt) return;
+  const msg = `Praise the Lord! I have given to Ophel Ministry.\nReceipt no: ${rcpt.no}\nName: ${rcpt.name}\n` +
+    `For: ${rcpt.purpose}\nAmount: ₹${rcpt.amount.toFixed(2)}\n` +
+    (rcpt.utr?`${mode==="Razorpay"?"Payment ID":"UPI Ref (UTR)"}: ${rcpt.utr}\n`:"") + `Please confirm. Thank you.`;
+  $("wa").href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+}
+async function capture(){
+  return html2canvas($("receipt"), { scale:2, backgroundColor:"#ffffff", useCORS:true });
+}
+const fileBase = () => `Ophel-Receipt-${rcpt.no}`;
+$("mk").addEventListener("click", makeReceipt);
+$("dlpdf").addEventListener("click", async ()=>{
+  try {
+    const c = await capture(), { jsPDF } = window.jspdf;
+    const pdf = new jsPDF({ unit:"pt", format:"a5" });
+    const w = pdf.internal.pageSize.getWidth() - 40, h = c.height * w / c.width;
+    pdf.addImage(c.toDataURL("image/png"), "PNG", 20, 20, w, h);
+    pdf.save(fileBase()+".pdf");
+  } catch(e){ $("rerr").textContent = "Could not create the PDF. Use Save as image or Print instead."; }
+});
+$("dlimg").addEventListener("click", async ()=>{
+  try {
+    const c = await capture();
+    c.toBlob(b=>{ const u=URL.createObjectURL(b), l=document.createElement("a");
+      l.href=u; l.download=fileBase()+".png"; l.click(); setTimeout(()=>URL.revokeObjectURL(u),2000); });
+  } catch(e){ $("rerr").textContent = "Could not save the image. Please use Print instead."; }
+});
+$("prt").addEventListener("click", ()=>window.print());
+
+/* ---------- amount chips ---------- */
+document.querySelectorAll('input[name="chip"]').forEach(c=>{
+  c.addEventListener("change",()=>{ $("amount").value = c.value; refresh(); });
+});
+$("amount").addEventListener("input",()=>{
+  document.querySelectorAll('input[name="chip"]').forEach(c=>c.checked = (c.value===$("amount").value));
+  refresh();
+});
+document.querySelectorAll('input[name="purpose"]').forEach(r=>r.addEventListener("change",refresh));
+$("name").addEventListener("input",refresh);
+
+/* ---------- QR code ---------- */
+let qr;
+function drawQR(){
+  if (!window.QRCode || isMobile) return;
+  const text = "upi://pay?" + upiParams(true);
+  if (!qr){ qr = new QRCode($("qr"), { text, width:190, height:190, correctLevel: QRCode.CorrectLevel.M }); }
+  else { qr.clear(); qr.makeCode(text); }
+}
+function refresh(){ if ($("amount").value) validate(); else $("err").textContent=""; drawQR(); updateSum(); }
+
+$("vpaText").textContent = CONFIG.upiId;
+$("copy").addEventListener("click", async ()=>{
+  try { await navigator.clipboard.writeText(CONFIG.upiId); $("copy").textContent = "Copied"; }
+  catch { $("copy").textContent = "Copy failed"; }
+  setTimeout(()=>$("copy").textContent="Copy",1800);
+});
+
+/* ---------- optional Razorpay (cards, net banking, wallets, UPI) ---------- */
+if (CONFIG.razorpayKey){
+  $("rzp").hidden = false; $("cardOr").hidden = false;
+  const s = document.createElement("script"); s.src = "https://checkout.razorpay.com/v1/checkout.js"; document.head.appendChild(s);
+  $("rzp").addEventListener("click", ()=>{
+    if (!validate()) { $("amount").focus(); return; }
+    const rz = new Razorpay({
+      key: CONFIG.razorpayKey,
+      amount: Math.round(getAmount()*100),        // paise
+      currency: "INR",
+      name: CONFIG.payee,
+      description: purpose(),
+      prefill: { name: $("name").value.trim(), contact: $("phone").value.trim() },
+      theme: { color: "#B7821A" },
+      handler: r => {
+        mode = "Razorpay";
+        $("utr").value = r.razorpay_payment_id;
+        showAfter();
+        $("afterTitle").textContent = "Thank you! Payment received.";
+        if ($("rname").value.trim()) makeReceipt();
+      }
+    });
+    rz.open();
+  });
+}
+
+drawQR();
+loadPending();
+</script>
+</body>
+</html>
