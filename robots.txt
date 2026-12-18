@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ophel-ministry.com/sitemap.xml
